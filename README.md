@@ -100,6 +100,17 @@ Clair is an **experimental research system**. It is not validated as generally a
 
 Please do not use this repository's historical contents as proof of unpublished V4 implementation details. Research demonstrations should include the code revision, environment, methodology, and evidence required to reproduce their claims.
 
+## Archive guide
+
+For the project overview and later development stages, visit the [public Clair hub](https://github.com/bhilton114/Clair).
+
+| Historical material | Document |
+| --- | --- |
+| Introduction | [General summary](summaries.md) and [V3.3 technical overview](TECHNICAL_OVERVIEW_PARTNER) |
+| Development history | [Roadmap](Roadmap) and [restoration ledger](Clair%20Restoration%20Ledger) |
+| Evaluation | [Developer-reported GAIA-style benchmark](Benchmark_GAIA_results) |
+| Research | [Governed Experience Reuse, draft 0.1](research/2026-governed-experience-reuse.md) |
+
 ## Historical V3 snapshot
 
 The earlier public README documented work on resourcefulness, relation validation (e.g., founder versus owner), document-first reasoning, fallback recovery, and verification-aware memory. Its historical checkpoint was `416 passed, 1 skipped` after RESTORE-020A. This repository remains a public reference point for that earlier phase.
