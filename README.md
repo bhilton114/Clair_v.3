@@ -1,5 +1,7 @@
 # Project Clair
 
+**Historical V3 record.** The milestones and open items below refer to this repository’s research stage. For the current technical overview and trial results, see the [Project Clair research hub](https://github.com/bhilton114/Clair#metrics).
+
 **Cognitive Learning and Interactive Reasoner (Clair)**  
 **Research prototype | Local-first AI architecture | Active development**
 
@@ -78,7 +80,7 @@ Test counts from different scopes should **not** be added together or compared a
 
 In October 2026, Clair was exercised through a local server and an Android browser-based tester on the same network. An experimental APK interface was also tested. These are development demonstrations, not a public APK release, independent security review, or claim of production readiness.
 
-## Current research questions
+## Research questions at the V3 checkpoint
 
 1. Can long-lived assistants enforce durable evidence and memory provenance across restarts?
 2. How should contradicted, rejected, or superseded evidence be excluded from later reasoning and experience reuse?

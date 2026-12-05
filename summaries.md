@@ -1,5 +1,7 @@
 # Project Clair General Summary
 
+**Historical V3 record.** The milestones and open items below refer to this repository’s research stage. For the current technical overview and trial results, see the [Project Clair research hub](https://github.com/bhilton114/Clair#metrics).
+
 Project Clair is a personal AI reasoning system built around modular cognition, governed memory, tool/resource use, and evidence-aware answering.
 
 The project began as an attempt to build a private cognitive assistant that could reason, remember, reflect, and eventually support a human user through learning, planning, conversation, and decision-making. Clair is not being designed as a simple chatbot. The goal is to build a reusable reasoning architecture that can detect what a task requires, decide what capability is needed, gather or check information when necessary, evaluate evidence, and avoid unsupported guessing.
